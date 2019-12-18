@@ -18,5 +18,15 @@ For fields metadata reserved 1024 bytes from _((BLOCK_SIZE - 1) * 1024; (BLOCK_S
 Index metadata block:
 
 ![](https://i.ibb.co/SPrdvjG/1.png)
+For example the seek for index metadata is 0 bytes.
+Number of indexes = 2, pos = 0, size = 4 byte
+Seek of index 1 = 12, pos = 4 byte, size = 4 byte
+Seek of index 2 = 20, pos = 8 byte, size = 4 byte
+Size of 1 index = 1, pos = 12 byte, size = 4 byte
+Type of 1 index = 1, pos = 16 byte, size = 2 byte
+Filed names for 1 index = "id", pos = 18 byte, size = 2 byte
+Size of 2 index = 1, pos = 20 byte, size = 4 byte
+Type of 2 index = 1, pos = 24 byte, size = 2 byte
+Filed names for 2 index = "id%name%", pos = 26 byte, size = 7 byte
 
 
