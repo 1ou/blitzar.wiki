@@ -15,4 +15,8 @@ First (BLOCK_SIZE * 1024) KB reserved for metadata. By default it is 16384.
 For indexes metadata reserved 1024 bytes from _((BLOCK_SIZE - 2) * 1024; (BLOCK_SIZE - 1) * 1024]_<br>
 For fields metadata reserved 1024 bytes from _((BLOCK_SIZE - 1) * 1024; (BLOCK_SIZE * 1024)]_
 
+Index metadata block:
+
+![](https://ibb.co/37zMh3Q)
+
 
