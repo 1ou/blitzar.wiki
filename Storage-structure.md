@@ -2,7 +2,7 @@ How is the data stored in the database?
 
 The each database has own directory according the name.
 
-**/ROOT_DIRECTORY/databaseone**
+**/ROOT_DIRECTORY/databaseone**<br>
 **/ROOT_DIRECTORY/databasetwo**
 
 In the database directory stores tables. Each table has own file with **.ddd** extension.
