@@ -17,6 +17,6 @@ For fields metadata reserved 1024 bytes from _((BLOCK_SIZE - 1) * 1024; (BLOCK_S
 
 Index metadata block:
 
-![](https://ibb.co/37zMh3Q)
+![](https://i.ibb.co/SPrdvjG/1.png)
 
 
